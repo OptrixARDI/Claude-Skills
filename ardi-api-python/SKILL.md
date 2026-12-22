@@ -1,5 +1,5 @@
 ---
-name: ardi-python-api
+name: ardi-api-python
 description: Use the `ardiapi` Python module to connect to an ARDI server, subscribe to live data, read historical data (as pandas DataFrames) and run AQL (ARDI Query Language) queries. Use when writing or debugging Python that reads from ARDI, including client scripts, reports, and drivers that need to read ARDI values back (e.g. Session/AddChannel/AQLQuery/History code).
 ---
 

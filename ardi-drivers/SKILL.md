@@ -1,5 +1,5 @@
 ---
-name: ardi-python-driver
+name: ardi-drivers
 description: Build ARDI data-source drivers in Python. Covers LIVE drivers (polling current values into ARDI) and HISTORICAL drivers (answering time-range queries), plus the web UI folder they need. Enforces the ARDI Driver Guidelines for historical data. Use when asked to create, modify, review or debug an ARDI driver, a driverbase/histdriverbase script, or files under /opt/ardi/drivers.
 ---
 

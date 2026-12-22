@@ -1,5 +1,5 @@
 ---
-name: ardi-javascript-api
+name: ardi-api-js
 description: Use ARDI's browser JavaScript API (`hmitt.js` / `HMITTPanel`) to subscribe to live data, and the AQL table endpoint (`/aql/api/table`) to read historical data, from an ARDI server. Use when writing or debugging JavaScript/HTML/SVG that displays ARDI values, including web pages, dashboards, SVG HMIs and anything that calls `Sub`/`Connect`/`GetValue` or fetches ARDI history with AQL `GETHISTORY`.
 ---
 

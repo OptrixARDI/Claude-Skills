@@ -1,5 +1,5 @@
 ---
-name: ardi-mplreport
+name: ardi-reports
 description: Create or edit ARDI Python reports built with the ARDI MatPlotLib Reporting Library (ardi.util.mplreport) — report.py files, @mplreport.ardireport, FetchHistory/AQL queries, trend charts. Use when the user asks for an ARDI report, an mplreport, or a chart of ARDI property history, so the ardi.com.au docs don't need re-fetching.
 ---
 

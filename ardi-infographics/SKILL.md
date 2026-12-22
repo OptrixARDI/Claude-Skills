@@ -1,5 +1,5 @@
 ---
-name: ARDI Display Creation
+name: ardi-infographics
 description: Documentation that covers the creation of ARDI interactive dashboards/displays in Javascript.  Use when the user asks for an re-usable display, infographic or 'ARDI display' that can be published.
 ---
 
